@@ -36,7 +36,6 @@ To edit the information for an existing technology, you need to open a Pull Requ
 | [NextGraph](https://nextgraph.org)                                                      | [`nextgraph-org/landscape-data`](https://github.com/nextgraph-org/landscape-data)           |
 | [PowerSync](placeholder-homepage-powersync)                                             | [`powersync-ja/local-first-landscape-data`](https://github.com/powersync-ja/local-first-landscape-data) |
 | [TinyBase](placeholder-homepage-tinybase)                                               | [`tinyplex/tinybase-landscape-data`](https://github.com/tinyplex/tinybase-landscape-data)           |
-| [Triplit](placeholder-homepage-triplit)                                                 | [`aspen-cloud/local-first-landscape-data`](https://github.com/aspen-cloud/local-first-landscape-data) |
 | [Y-Sweet](placeholder-homepage-y-sweet)                                                 | [`jamsocket/y-sweet`](https://github.com/jamsocket/y-sweet)                                           |
 | [Yjs](placeholder-homepage-yjs)                                                         | [`yjs/local-first-landscape-data`](https://github.com/yjs/local-first-landscape-data)                     |
 | [Zero](placeholder-homepage-zero)                                                       | [`rocicorp/local-first-landscape-data`](https://github.com/rocicorp/local-first-landscape-data)         |

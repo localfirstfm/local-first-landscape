@@ -96,12 +96,6 @@ export const repos = Schema.decodeSync(Schema.Array(RepoInfo))([
     basePath: '',
   },
   {
-    id: 'triplit',
-    owner: 'aspen-cloud',
-    repo: 'local-first-landscape-data',
-    basePath: '',
-  },
-  {
     id: 'tinybase',
     owner: 'tinyplex',
     repo: 'tinybase-landscape-data',
